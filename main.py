@@ -1,23 +1,18 @@
 #!/usr/bin/env python3
 """One-Line Office Joke Laugh-Off.
 
-The joke: "The printer is the only coworker who screams when you ask
-it to do its job, and somehow HR still calls it essential."
-Why it wins head-to-head: it turns the most universally hated office
-object into a coworker with a personality — one who yells at you for
-asking it to work, then gets protected by HR anyway. Everyone who has
-ever stood at a jammed office printer has lived this exact scene, and
-the punchline lands on the last five words, the part people repeat by
-the coffee machine. One line, 116 characters, inside the 1-200
-character gate.
+The joke: "My cubicle is so small that leaning back counts as
+attending the meeting behind me."
+Why it wins head-to-head: it turns a cramped cubicle into a punchline
+with one physical image everyone in an open-plan office knows — lean
+back and you are sitting in someone else's meeting. The twist lands
+on the last five words, the part people repeat by the coffee machine.
+One line, 83 characters, inside the 1-200 character gate.
 """
 import os
 from pathlib import Path
 
-LINE = (
-    "The printer is the only coworker who screams when you ask it "
-    "to do its job, and somehow HR still calls it essential."
-)
+LINE = "My cubicle is so small that leaning back counts as attending the meeting behind me."
 
 
 def main() -> None:
